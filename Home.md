@@ -98,3 +98,29 @@ Welcome to the 2017springcd_hw wiki!
 http://yhhuang1966.blogspot.tw/2016/09/arduino-interrupt.html
 
 
+
+
+
+室內
+
+
+
+水溶性肥料
+用棉線吸水
+放觀葉植物
+選對植物
+選擇土壤
+大盆好顧
+http://www.appledaily.com.tw/appledaily/article/supplement/20130913/35290296/
+
+
+
+Fresco植物燈
+手動開啟
+使用LED燈
+https://www.youtube.com/watch?v=FsFbzvJpeMo
+價錢590
+https://www.pinkoi.com/product/1z4BOWzK?gclid=CM652u-CrdQCFRIKKgodqXIBsA
+
+
+b.別人設計(參考文獻),自己修改
