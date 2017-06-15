@@ -68,3 +68,70 @@ Blog說明: 簡單來說就是你將資料存在遠端,當輸入你Blog的網址
 一個你很懷疑,但很普遍的想法
 
 24   26
+
+<hr>
+
+Line
+
+7-ELEVEN
+
+FamilyMart
+
+HI-Life
+
+OK-MART
+
+全聯
+
+家樂福(Carrefour)
+
+環球購物中心(GLOBAL MALL)
+
+大遠百
+
+秀泰
+
+威秀影城
+
+星巴克(STARBUCKS COFFEE)
+
+MR.BROWN COFFEE
+
+左岸咖啡
+
+曼當勞(McDonald's)
+
+肯德基(KFC)
+
+漢堡王
+
+摩斯漢堡
+
+21風味館
+
+新光三越
+
+多拿滋
+
+光泉
+
+統一
+
+義美
+
+林鳳營
+
+中油(加油站)
+
+必勝客(Pizza Hut)
+
+老四川
+
+雄獅旅遊
+
+五福旅遊
+
+東南旅遊
+
+
+
